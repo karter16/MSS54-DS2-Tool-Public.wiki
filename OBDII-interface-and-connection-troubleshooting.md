@@ -34,7 +34,7 @@ See also: [FTDI D2XX driver setup](FTDI-D2XX-driver-setup)
 
 ## Choosing COM port vs FTDI D2XX
 
-If both options are available, the app prefers `FTDI D2XX` because it can read extra cable signals such as KL30 and KL15.
+If both options are available, the app prefers `FTDI D2XX` as it is considered to be more reliable.
 
 Use `COM port` when:
 
