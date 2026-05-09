@@ -1,5 +1,3 @@
-# MSS54 Memory Layout and Read/Write Types
-
 This page explains, in plain language, how the BMW MSS54/MSS54HP DME(ECU) memory is structured and what people usually mean when they talk about reading or writing the ECU.
 
 The MSS54 is not just one single block of memory. It contains several different areas, each with a different purpose. Some areas contain the DME's main operating software, some contain calibration/tune data, and some contain vehicle-specific or learned information.
