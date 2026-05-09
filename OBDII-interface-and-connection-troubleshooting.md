@@ -30,7 +30,7 @@ Recommended path:
 
 If you are using a non-genuine FTDI cable, Windows may not automatically choose the best driver. You may need to update the driver manually in Device Manager.
 
-See also: [FTDI D2XX driver setup](ftdi-d2xx-driver-setup.md)
+See also: [FTDI D2XX driver setup](FTDI-D2XX-driver-setup)
 
 ## Choosing COM port vs FTDI D2XX
 
