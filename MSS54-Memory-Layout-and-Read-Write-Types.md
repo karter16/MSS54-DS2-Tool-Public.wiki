@@ -111,8 +111,6 @@ There are two common app write operations:
 1. **Write Tune**
 2. **Write Program**
 
-These correspond to the two read types above.
-
 ---
 
 ## Write Tune
@@ -144,19 +142,15 @@ If the maps are at different addresses, the DME may end up with invalid calibrat
 
 ## Write Program
 
-**Write Program** writes the main program area and associated tune data.
+**Write Program** writes the main program area.
 
-This is a much more significant operation than Write Tune.
-
-It may replace the DME's actual operating software, not just the tune.
+It does NOT replace the other areas of the memory captured by a Full Read. It does use a full binary as the input however.
 
 ### When to use Write Program
 
 Use this when:
 
 - Recovering a DME
-- Replacing the full software image
-- Cloning compatible DME software
 - Performing a full software conversion
 - Restoring a known-good full backup
 
@@ -221,7 +215,6 @@ This can include:
 - Adaptions
 - Learned values
 - Coding information
-- Immobiliser or vehicle-specific data, depending on DME and configuration
 - Other non-volatile settings
 
 EEPROM is different from the tune area. Clearing or overwriting EEPROM can change learned behaviour or vehicle-specific configuration.
@@ -286,7 +279,7 @@ This is the safest and most common workflow.
 
 ### Full binary
 
-A full binary contains the main program area and the tune area.
+A full binary contains a full copy of the DME's memory.
 
 Typical use:
 
@@ -334,13 +327,6 @@ This avoids touching the main program or other sensitive regions.
 ### Full backup workflow
 
 Before doing major work, it is useful to have a full backup:
-
-```text
-1. Read Full
-2. Save it safely
-3. Read Tune separately
-4. Save Adaptions/EEPROM if supported or required
-```
 
 This gives you the best chance of recovering the DME if something goes wrong later.
 
@@ -397,7 +383,7 @@ For most users:
 
 > A **full read** is like backing up the DME's software and tune together.
 
-> **Write Program** is like replacing the DME's actual software and tune together.
+> **Write Program** is like replacing the DME's actual software.
 
 > An **Adaptions/EEPROM read/write** is like backing up or restoring the DME's memory of learned and vehicle-specific information.
 
