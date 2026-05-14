@@ -11,7 +11,7 @@ Check these first:
 - Plug the USB end into the PC.
 - Plug the OBDII end into the car.
 - Try a different USB port.
-- Click `Check Again` or `Refresh Devices` in the app.
+- Click `Refresh` in the app.
 - Unplug the interface, wait a few seconds, then plug it back in.
 - Close other diagnostic apps that might already be using the cable.
 
